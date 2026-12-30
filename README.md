@@ -1,0 +1,6 @@
+Mod1-   kreorgb-mod : this is a mod i created with claude whtihc uses the Open RGB SDK server to connect with the Kreo swarm 75 keyboard(I have only tested in this keyboard since I have no otehr keyboards or friends with mechanical keyboards)
+The kreorgb mod only works with the keyboard connected to the pc via usb cable in my case only A to C cable worked exactly don't know why i think it has something to do with the Open RGB software
+What this mod does is lights up the keyboard RGB to a purble color when the player is on the main menu and when entering a world creative or survival the rgb indicates the health and hunger bar of the playeer and when under water it shows the bubble level and the keyboard flashes red when the player takes damage and when popping a totem there is a yellow to green transition effect 
+
+Mod2-   recipes-menu this is simple mod that also works in survival without turing on commands and the command to open the mod is /recipes 
+When opening the mod screen there are 2 option potion recipeis and crafting recipes when clicking potion it shows all the potions in game and also there is a search bar and when cilcking any potion it shows then entire recipe to make it ans same with the crafting menu as well. 
